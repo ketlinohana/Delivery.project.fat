@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>io.micrometer</groupId>
+  <artifactId>micrometer-tracing-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260602191457</lastUpdated>
+    <snapshot>
+      <timestamp>20260602.191440</timestamp>
+      <buildNumber>5</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom.asc</extension>
+        <value>1.5.12-20260602.191440-5</value>
+        <updated>20260602191440</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom.sha512</extension>
+        <value>1.5.12-20260602.191440-5</value>
+        <updated>20260602191440</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>1.5.12-20260602.191440-5</value>
+        <updated>20260602191440</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom.asc.sha512</extension>
+        <value>1.5.12-20260602.191440-5</value>
+        <updated>20260602191440</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>1.5.12-SNAPSHOT</version>
+</metadata>

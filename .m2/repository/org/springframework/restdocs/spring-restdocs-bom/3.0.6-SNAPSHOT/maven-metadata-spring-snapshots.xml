@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.restdocs</groupId>
+  <artifactId>spring-restdocs-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260507082215</lastUpdated>
+    <snapshot>
+      <timestamp>20260507.082045</timestamp>
+      <buildNumber>13</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom.asc</extension>
+        <value>3.0.6-20260507.082045-13</value>
+        <updated>20260507082045</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>3.0.6-20260507.082045-13</value>
+        <updated>20260507082045</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>3.0.6-SNAPSHOT</version>
+</metadata>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.integration</groupId>
+  <artifactId>spring-integration-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260529191851</lastUpdated>
+    <snapshot>
+      <timestamp>20260529.191713</timestamp>
+      <buildNumber>31</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>6.5.9-20260529.191713-31</value>
+        <updated>20260529191713</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>6.5.9-20260529.191713-31</value>
+        <updated>20260529191713</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>6.5.9-SNAPSHOT</version>
+</metadata>

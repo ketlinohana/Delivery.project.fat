@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.ws</groupId>
+  <artifactId>spring-ws-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260512073754</lastUpdated>
+    <snapshot>
+      <timestamp>20260512.073633</timestamp>
+      <buildNumber>6</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom.asc</extension>
+        <value>4.1.4-20260512.073633-6</value>
+        <updated>20260512073633</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>4.1.4-20260512.073633-6</value>
+        <updated>20260512073633</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>4.1.4-SNAPSHOT</version>
+</metadata>

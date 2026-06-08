@@ -1,0 +1,222 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.13.0
+2 info using node@v25.8.2
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm install acodex-server@latest
+7 verbose argv "install" "--global" "acodex-server@latest" "--unsafe-perm"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-05-02T22_55_44_069Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-05-02T22_55_44_069Z-debug-0.log
+10 warn Unknown cli config "--unsafe-perm". This will stop working in the next major version of npm.
+11 silly packumentCache heap:1066401792 maxSize:266600448 maxEntrySize:133300224
+12 silly logfile start cleaning logs, removing 1 files
+13 silly logfile done cleaning log files
+14 silly packumentCache corgi:https://registry.npmjs.org/acodex-server cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/acodex-server 963ms (cache miss)
+16 silly packumentCache corgi:https://registry.npmjs.org/acodex-server set size:undefined disposed:false
+17 silly idealTree buildDeps
+18 silly fetch manifest acodex-server@1.1.7
+19 silly packumentCache full:https://registry.npmjs.org/acodex-server cache-miss
+20 http cache https://registry.npmjs.org/acodex-server 57ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/acodex-server set size:30622 disposed:false
+22 silly placeDep ROOT acodex-server@1.1.7 OK for:  want: 1.1.7
+23 silly fetch manifest @hono/node-server@^1.12.2
+24 silly packumentCache full:https://registry.npmjs.org/@hono%2fnode-server cache-miss
+25 silly fetch manifest @xterm/addon-serialize@^0.13.0
+26 silly packumentCache full:https://registry.npmjs.org/@xterm%2faddon-serialize cache-miss
+27 silly fetch manifest @xterm/headless@^5.5.0
+28 silly packumentCache full:https://registry.npmjs.org/@xterm%2fheadless cache-miss
+29 silly fetch manifest @xterm/xterm@^5.5.0
+30 silly packumentCache full:https://registry.npmjs.org/@xterm%2fxterm cache-miss
+31 silly fetch manifest commander@^11.1.0
+32 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+33 silly fetch manifest hono@^3.12.12
+34 silly packumentCache full:https://registry.npmjs.org/hono cache-miss
+35 silly fetch manifest node-pty@^1.0.0
+36 silly packumentCache full:https://registry.npmjs.org/node-pty cache-miss
+37 http cache https://registry.npmjs.org/@hono%2fnode-server 138ms (cache hit)
+38 silly packumentCache full:https://registry.npmjs.org/@hono%2fnode-server set size:248345 disposed:false
+39 silly fetch manifest ws@^8.18.0
+40 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+41 http cache https://registry.npmjs.org/node-pty 156ms (cache hit)
+42 silly packumentCache full:https://registry.npmjs.org/node-pty set size:511494 disposed:false
+43 http cache https://registry.npmjs.org/commander 264ms (cache hit)
+44 silly packumentCache full:https://registry.npmjs.org/commander set size:306301 disposed:false
+45 http cache https://registry.npmjs.org/@xterm%2fheadless 310ms (cache hit)
+46 silly packumentCache full:https://registry.npmjs.org/@xterm%2fheadless set size:662496 disposed:false
+47 http cache https://registry.npmjs.org/@xterm%2faddon-serialize 373ms (cache hit)
+48 silly packumentCache full:https://registry.npmjs.org/@xterm%2faddon-serialize set size:1024248 disposed:false
+49 http cache https://registry.npmjs.org/@xterm%2fxterm 422ms (cache hit)
+50 silly packumentCache full:https://registry.npmjs.org/@xterm%2fxterm set size:2078167 disposed:false
+51 http cache https://registry.npmjs.org/hono 535ms (cache hit)
+52 silly packumentCache full:https://registry.npmjs.org/hono set size:5659872 disposed:false
+53 http cache https://registry.npmjs.org/ws 876ms (cache hit)
+54 silly packumentCache full:https://registry.npmjs.org/ws set size:415737 disposed:false
+55 silly fetch manifest hono@^4
+56 silly packumentCache full:https://registry.npmjs.org/hono cache-miss
+57 http cache https://registry.npmjs.org/hono 53ms (cache hit)
+58 silly packumentCache full:https://registry.npmjs.org/hono set size:5659872 disposed:false
+59 silly fetch manifest bufferutil@^4.0.1
+60 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+61 http cache https://registry.npmjs.org/bufferutil 30ms (cache hit)
+62 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:52763 disposed:false
+63 silly fetch manifest utf-8-validate@>=5.0.2
+64 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+65 http cache https://registry.npmjs.org/utf-8-validate 34ms (cache hit)
+66 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:77148 disposed:false
+67 silly placeDep node_modules/acodex-server @hono/node-server@1.19.14 OK for: acodex-server@1.1.7 want: ^1.12.2
+68 silly placeDep node_modules/acodex-server @xterm/addon-serialize@0.13.0 OK for: acodex-server@1.1.7 want: ^0.13.0
+69 silly placeDep node_modules/acodex-server @xterm/xterm@5.5.0 OK for: @xterm/addon-serialize@0.13.0 want: ^5.0.0
+70 silly placeDep node_modules/acodex-server @xterm/headless@5.5.0 OK for: acodex-server@1.1.7 want: ^5.5.0
+71 silly placeDep node_modules/acodex-server commander@11.1.0 OK for: acodex-server@1.1.7 want: ^11.1.0
+72 silly placeDep node_modules/acodex-server hono@3.12.12 OK for: acodex-server@1.1.7 want: ^3.12.12
+73 silly placeDep node_modules/acodex-server node-pty@1.1.0 OK for: acodex-server@1.1.7 want: ^1.0.0
+74 silly placeDep node_modules/acodex-server ws@8.20.0 OK for: acodex-server@1.1.7 want: ^8.18.0
+75 silly fetch manifest node-addon-api@^7.1.0
+76 silly packumentCache full:https://registry.npmjs.org/node-addon-api cache-miss
+77 http cache https://registry.npmjs.org/node-addon-api 22ms (cache hit)
+78 silly packumentCache full:https://registry.npmjs.org/node-addon-api set size:347062 disposed:false
+79 warn ERESOLVE overriding peer dependency {
+79 warn ERESOLVE   code: 'ERESOLVE',
+79 warn ERESOLVE   edge: {
+79 warn ERESOLVE     type: 'peer',
+79 warn ERESOLVE     name: 'hono',
+79 warn ERESOLVE     spec: '^4',
+79 warn ERESOLVE     error: 'INVALID',
+79 warn ERESOLVE     from: {
+79 warn ERESOLVE       name: '@hono/node-server',
+79 warn ERESOLVE       version: '1.19.14',
+79 warn ERESOLVE       location: 'node_modules/acodex-server/node_modules/@hono/node-server',
+79 warn ERESOLVE       isWorkspace: false,
+79 warn ERESOLVE       dependents: [Array]
+79 warn ERESOLVE     }
+79 warn ERESOLVE   },
+79 warn ERESOLVE   dep: {
+79 warn ERESOLVE     name: 'hono',
+79 warn ERESOLVE     version: '4.12.16',
+79 warn ERESOLVE     whileInstalling: {
+79 warn ERESOLVE       name: '@hono/node-server',
+79 warn ERESOLVE       version: '1.19.14',
+79 warn ERESOLVE       path: '/data/data/com.termux/files/usr/lib/node_modules/acodex-server/node_modules/@hono/node-server'
+79 warn ERESOLVE     },
+79 warn ERESOLVE     location: 'node_modules/hono',
+79 warn ERESOLVE     isWorkspace: false,
+79 warn ERESOLVE     dependents: [ [Object] ]
+79 warn ERESOLVE   },
+79 warn ERESOLVE   force: false,
+79 warn ERESOLVE   isMine: false,
+79 warn ERESOLVE   strictPeerDeps: false,
+79 warn ERESOLVE   current: {
+79 warn ERESOLVE     name: 'hono',
+79 warn ERESOLVE     version: '3.12.12',
+79 warn ERESOLVE     location: 'node_modules/acodex-server/node_modules/hono',
+79 warn ERESOLVE     isWorkspace: false,
+79 warn ERESOLVE     dependents: [ [Object] ]
+79 warn ERESOLVE   },
+79 warn ERESOLVE   peerConflict: {
+79 warn ERESOLVE     current: {
+79 warn ERESOLVE       name: 'hono',
+79 warn ERESOLVE       version: '3.12.12',
+79 warn ERESOLVE       location: 'node_modules/acodex-server/node_modules/hono',
+79 warn ERESOLVE       isWorkspace: false,
+79 warn ERESOLVE       dependents: [Array]
+79 warn ERESOLVE     },
+79 warn ERESOLVE     peer: {
+79 warn ERESOLVE       name: 'hono',
+79 warn ERESOLVE       version: '4.12.16',
+79 warn ERESOLVE       whileInstalling: [Object],
+79 warn ERESOLVE       location: 'node_modules/hono',
+79 warn ERESOLVE       isWorkspace: false,
+79 warn ERESOLVE       dependents: [Array]
+79 warn ERESOLVE     }
+79 warn ERESOLVE   }
+79 warn ERESOLVE }
+80 silly placeDep node_modules/acodex-server node-addon-api@7.1.1 OK for: node-pty@1.1.0 want: ^7.1.0
+81 silly reify moves {}
+82 http cache node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz 1ms (cache hit)
+83 http cache acodex-server@https://registry.npmjs.org/acodex-server/-/acodex-server-1.1.7.tgz 1ms (cache hit)
+84 http cache ws@https://registry.npmjs.org/ws/-/ws-8.20.0.tgz 0ms (cache hit)
+85 http cache node-pty@https://registry.npmjs.org/node-pty/-/node-pty-1.1.0.tgz 0ms (cache hit)
+86 http cache hono@https://registry.npmjs.org/hono/-/hono-3.12.12.tgz 1ms (cache hit)
+87 http cache commander@https://registry.npmjs.org/commander/-/commander-11.1.0.tgz 0ms (cache hit)
+88 http cache @xterm/headless@https://registry.npmjs.org/@xterm/headless/-/headless-5.5.0.tgz 0ms (cache hit)
+89 http cache @xterm/xterm@https://registry.npmjs.org/@xterm/xterm/-/xterm-5.5.0.tgz 1ms (cache hit)
+90 http cache @xterm/addon-serialize@https://registry.npmjs.org/@xterm/addon-serialize/-/addon-serialize-0.13.0.tgz 0ms (cache hit)
+91 http cache @hono/node-server@https://registry.npmjs.org/@hono/node-server/-/node-server-1.19.14.tgz 1ms (cache hit)
+92 info run node-pty@1.1.0 install node_modules/acodex-server/node_modules/node-pty node scripts/prebuild.js || node-gyp rebuild
+93 info run node-pty@1.1.0 install { code: 1, signal: null }
+94 verbose stack Error: command failed
+94 verbose stack     at promiseSpawn (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/lib/index.js:22:22)
+94 verbose stack     at spawnWithShell (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/lib/index.js:124:10)
+94 verbose stack     at promiseSpawn (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/lib/index.js:12:12)
+94 verbose stack     at runScriptPkg (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/run-script-pkg.js:79:13)
+94 verbose stack     at runScript (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/run-script.js:9:12)
+94 verbose stack     at /data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:328:17
+94 verbose stack     at run (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/promise-call-limit/dist/commonjs/index.js:67:22)
+94 verbose stack     at /data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/promise-call-limit/dist/commonjs/index.js:84:9
+94 verbose stack     at new Promise (<anonymous>)
+94 verbose stack     at callLimit (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/promise-call-limit/dist/commonjs/index.js:35:69)
+95 verbose pkgid node-pty@1.1.0
+96 error code 1
+97 error path /data/data/com.termux/files/usr/lib/node_modules/acodex-server/node_modules/node-pty
+98 error command failed
+99 error command sh -c node scripts/prebuild.js || node-gyp rebuild
+100 error [32m> Checking prebuilds...[0m
+100 error [33m> Rebuilding because directory /data/data/com.termux/files/usr/lib/node_modules/acodex-server/node_modules/node-pty/prebuilds/android-arm64 does not exist[0m
+101 error gyp info it worked if it ends with ok
+101 error gyp info using node-gyp@12.3.0
+101 error gyp info using node@25.8.2 | android | arm64
+101 error gyp info find Python using Python version 3.13.13 found at "/data/data/com.termux/files/usr/bin/python3"
+101 error gyp info spawn /data/data/com.termux/files/usr/bin/python3
+101 error gyp info spawn args [
+101 error gyp info spawn args '/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/gyp/gyp_main.py',
+101 error gyp info spawn args 'binding.gyp',
+101 error gyp info spawn args '-f',
+101 error gyp info spawn args 'make',
+101 error gyp info spawn args '-I',
+101 error gyp info spawn args '/data/data/com.termux/files/usr/lib/node_modules/acodex-server/node_modules/node-pty/build/config.gypi',
+101 error gyp info spawn args '-I',
+101 error gyp info spawn args '/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/addon.gypi',
+101 error gyp info spawn args '-I',
+101 error gyp info spawn args '/data/data/com.termux/files/home/.cache/node-gyp/25.8.2/include/node/common.gypi',
+101 error gyp info spawn args '-Dlibrary=shared_library',
+101 error gyp info spawn args '-Dvisibility=default',
+101 error gyp info spawn args '-Dnode_root_dir=/data/data/com.termux/files/home/.cache/node-gyp/25.8.2',
+101 error gyp info spawn args '-Dnode_gyp_dir=/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp',
+101 error gyp info spawn args '-Dnode_lib_file=/data/data/com.termux/files/home/.cache/node-gyp/25.8.2/<(target_arch)/node.lib',
+101 error gyp info spawn args '-Dmodule_root_dir=/data/data/com.termux/files/usr/lib/node_modules/acodex-server/node_modules/node-pty',
+101 error gyp info spawn args '-Dnode_engine=v8',
+101 error gyp info spawn args '--depth=.',
+101 error gyp info spawn args '--no-parallel',
+101 error gyp info spawn args '--generator-output',
+101 error gyp info spawn args 'build',
+101 error gyp info spawn args '-Goutput_dir=.'
+101 error gyp info spawn args ]
+101 error gyp: Undefined variable android_ndk_path in binding.gyp while trying to load binding.gyp
+101 error gyp ERR! configure error 
+101 error gyp ERR! stack Error: `gyp` failed with exit code: 1
+101 error gyp ERR! stack at ChildProcess.<anonymous> (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/lib/configure.js:317:18)
+101 error gyp ERR! stack at ChildProcess.emit (node:events:508:20)
+101 error gyp ERR! stack at ChildProcess._handle.onexit (node:internal/child_process:294:12)
+101 error gyp ERR! System Linux 5.10.236-android13-4-31267806
+101 error gyp ERR! command "/data/data/com.termux/files/usr/bin/node" "/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "rebuild"
+101 error gyp ERR! cwd /data/data/com.termux/files/usr/lib/node_modules/acodex-server/node_modules/node-pty
+101 error gyp ERR! node -v v25.8.2
+101 error gyp ERR! node-gyp -v v12.3.0
+101 error gyp ERR! $npm_package_name node-pty
+101 error gyp ERR! $npm_package_version 1.1.0
+101 error gyp ERR! not ok
+102 silly unfinished npm timer reify 1777762547698
+103 silly unfinished npm timer reify:build 1777762554826
+104 silly unfinished npm timer build 1777762554829
+105 silly unfinished npm timer build:deps 1777762554830
+106 silly unfinished npm timer build:run:install 1777762554880
+107 silly unfinished npm timer build:run:install:node_modules/acodex-server/node_modules/node-pty 1777762554881
+108 verbose cwd /data/data/com.termux/files/home
+109 verbose os Linux 5.10.236-android13-4-31267806
+110 verbose node v25.8.2
+111 verbose npm  v11.13.0
+112 verbose exit 1
+113 verbose code 1
+114 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2026-05-02T22_55_44_069Z-debug-0.log

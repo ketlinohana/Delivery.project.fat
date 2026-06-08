@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.data</groupId>
+  <artifactId>spring-data-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260602130139</lastUpdated>
+    <snapshot>
+      <timestamp>20260602.130136</timestamp>
+      <buildNumber>5</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>2025.0.12-20260602.130136-5</value>
+        <updated>20260602130136</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>2025.0.12-SNAPSHOT</version>
+</metadata>

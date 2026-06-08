@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.amqp</groupId>
+  <artifactId>spring-amqp-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260521150303</lastUpdated>
+    <snapshot>
+      <timestamp>20260521.145905</timestamp>
+      <buildNumber>8</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>3.2.11-20260521.145905-8</value>
+        <updated>20260521145905</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>3.2.11-20260521.145905-8</value>
+        <updated>20260521145905</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>3.2.11-SNAPSHOT</version>
+</metadata>

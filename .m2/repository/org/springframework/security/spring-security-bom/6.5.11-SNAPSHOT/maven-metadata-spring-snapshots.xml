@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.security</groupId>
+  <artifactId>spring-security-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260526215304</lastUpdated>
+    <snapshot>
+      <timestamp>20260526.214824</timestamp>
+      <buildNumber>10</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom.asc</extension>
+        <value>6.5.11-20260521.185915-1</value>
+        <updated>20260521185915</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>6.5.11-20260526.214824-10</value>
+        <updated>20260526214824</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module.asc</extension>
+        <value>6.5.11-20260521.185915-1</value>
+        <updated>20260521185915</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>6.5.11-20260526.214824-10</value>
+        <updated>20260526214824</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>6.5.11-SNAPSHOT</version>
+</metadata>

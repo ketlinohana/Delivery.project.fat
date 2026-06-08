@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.session</groupId>
+  <artifactId>spring-session-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260525144850</lastUpdated>
+    <snapshot>
+      <timestamp>20260525.144355</timestamp>
+      <buildNumber>5</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom.asc</extension>
+        <value>3.5.7-20260525.142924-1</value>
+        <updated>20260525142924</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>3.5.7-20260525.144355-5</value>
+        <updated>20260525144355</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module.asc</extension>
+        <value>3.5.7-20260525.142924-1</value>
+        <updated>20260525142924</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>3.5.7-20260525.144355-5</value>
+        <updated>20260525144355</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>3.5.7-SNAPSHOT</version>
+</metadata>

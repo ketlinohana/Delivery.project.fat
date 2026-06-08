@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.data</groupId>
+  <artifactId>spring-data-jpa-parent</artifactId>
+  <versioning>
+    <lastUpdated>20260602130849</lastUpdated>
+    <snapshot>
+      <timestamp>20260602.130104</timestamp>
+      <buildNumber>11</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>3.5.12-20260602.130104-11</value>
+        <updated>20260602130104</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>3.5.12-SNAPSHOT</version>
+</metadata>

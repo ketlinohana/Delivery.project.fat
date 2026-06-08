@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>io.projectreactor</groupId>
+  <artifactId>reactor-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260527073911</lastUpdated>
+    <snapshot>
+      <timestamp>20260527.073909</timestamp>
+      <buildNumber>5</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>2024.0.18-20260527.073909-5</value>
+        <updated>20260527073909</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>2024.0.18-20260527.073909-5</value>
+        <updated>20260527073909</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>2024.0.18-SNAPSHOT</version>
+</metadata>

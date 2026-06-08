@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.springframework.batch</groupId>
+  <artifactId>spring-batch-bom</artifactId>
+  <versioning>
+    <lastUpdated>20260601100924</lastUpdated>
+    <snapshot>
+      <timestamp>20260601.095656</timestamp>
+      <buildNumber>6</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>5.2.6-20260601.095656-6</value>
+        <updated>20260601095656</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>5.2.6-SNAPSHOT</version>
+</metadata>

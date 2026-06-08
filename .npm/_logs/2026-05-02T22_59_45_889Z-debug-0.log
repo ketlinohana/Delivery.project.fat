@@ -1,0 +1,103 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.13.0
+2 info using node@v25.8.2
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm install node-pty
+7 verbose argv "install" "--global" "node-pty"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-05-02T22_59_45_889Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-05-02T22_59_45_889Z-debug-0.log
+10 silly packumentCache heap:1066401792 maxSize:266600448 maxEntrySize:133300224
+11 silly logfile start cleaning logs, removing 1 files
+12 silly idealTree buildDeps
+13 silly fetch manifest node-pty@*
+14 silly packumentCache full:https://registry.npmjs.org/node-pty cache-miss
+15 silly logfile done cleaning log files
+16 http fetch GET 200 https://registry.npmjs.org/node-pty 1175ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmjs.org/node-pty set size:511494 disposed:false
+18 silly placeDep ROOT node-pty@1.1.0 OK for:  want: *
+19 silly fetch manifest node-addon-api@^7.1.0
+20 silly packumentCache full:https://registry.npmjs.org/node-addon-api cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/node-addon-api 86ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/node-addon-api set size:347062 disposed:false
+23 silly placeDep node_modules/node-pty node-addon-api@7.1.1 OK for: node-pty@1.1.0 want: ^7.1.0
+24 silly reify moves {}
+25 http cache node-pty@https://registry.npmjs.org/node-pty/-/node-pty-1.1.0.tgz 0ms (cache hit)
+26 http cache node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz 0ms (cache hit)
+27 info run node-pty@1.1.0 install node_modules/node-pty node scripts/prebuild.js || node-gyp rebuild
+28 info run node-pty@1.1.0 install { code: 1, signal: null }
+29 verbose stack Error: command failed
+29 verbose stack     at promiseSpawn (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/lib/index.js:22:22)
+29 verbose stack     at spawnWithShell (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/lib/index.js:124:10)
+29 verbose stack     at promiseSpawn (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/lib/index.js:12:12)
+29 verbose stack     at runScriptPkg (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/run-script-pkg.js:79:13)
+29 verbose stack     at runScript (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/run-script.js:9:12)
+29 verbose stack     at /data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:328:17
+29 verbose stack     at run (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/promise-call-limit/dist/commonjs/index.js:67:22)
+29 verbose stack     at /data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/promise-call-limit/dist/commonjs/index.js:84:9
+29 verbose stack     at new Promise (<anonymous>)
+29 verbose stack     at callLimit (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/promise-call-limit/dist/commonjs/index.js:35:69)
+30 verbose pkgid node-pty@1.1.0
+31 error code 1
+32 error path /data/data/com.termux/files/usr/lib/node_modules/node-pty
+33 error command failed
+34 error command sh -c node scripts/prebuild.js || node-gyp rebuild
+35 error [32m> Checking prebuilds...[0m
+35 error [33m> Rebuilding because directory /data/data/com.termux/files/usr/lib/node_modules/node-pty/prebuilds/android-arm64 does not exist[0m
+36 error gyp info it worked if it ends with ok
+36 error gyp info using node-gyp@12.3.0
+36 error gyp info using node@25.8.2 | android | arm64
+36 error gyp info find Python using Python version 3.13.13 found at "/data/data/com.termux/files/usr/bin/python3"
+36 error gyp info spawn /data/data/com.termux/files/usr/bin/python3
+36 error gyp info spawn args [
+36 error gyp info spawn args '/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/gyp/gyp_main.py',
+36 error gyp info spawn args 'binding.gyp',
+36 error gyp info spawn args '-f',
+36 error gyp info spawn args 'make',
+36 error gyp info spawn args '-I',
+36 error gyp info spawn args '/data/data/com.termux/files/usr/lib/node_modules/node-pty/build/config.gypi',
+36 error gyp info spawn args '-I',
+36 error gyp info spawn args '/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/addon.gypi',
+36 error gyp info spawn args '-I',
+36 error gyp info spawn args '/data/data/com.termux/files/home/.cache/node-gyp/25.8.2/include/node/common.gypi',
+36 error gyp info spawn args '-Dlibrary=shared_library',
+36 error gyp info spawn args '-Dvisibility=default',
+36 error gyp info spawn args '-Dnode_root_dir=/data/data/com.termux/files/home/.cache/node-gyp/25.8.2',
+36 error gyp info spawn args '-Dnode_gyp_dir=/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp',
+36 error gyp info spawn args '-Dnode_lib_file=/data/data/com.termux/files/home/.cache/node-gyp/25.8.2/<(target_arch)/node.lib',
+36 error gyp info spawn args '-Dmodule_root_dir=/data/data/com.termux/files/usr/lib/node_modules/node-pty',
+36 error gyp info spawn args '-Dnode_engine=v8',
+36 error gyp info spawn args '--depth=.',
+36 error gyp info spawn args '--no-parallel',
+36 error gyp info spawn args '--generator-output',
+36 error gyp info spawn args 'build',
+36 error gyp info spawn args '-Goutput_dir=.'
+36 error gyp info spawn args ]
+36 error gyp: Undefined variable android_ndk_path in binding.gyp while trying to load binding.gyp
+36 error gyp ERR! configure error 
+36 error gyp ERR! stack Error: `gyp` failed with exit code: 1
+36 error gyp ERR! stack at ChildProcess.<anonymous> (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/lib/configure.js:317:18)
+36 error gyp ERR! stack at ChildProcess.emit (node:events:508:20)
+36 error gyp ERR! stack at ChildProcess._handle.onexit (node:internal/child_process:294:12)
+36 error gyp ERR! System Linux 5.10.236-android13-4-31267806
+36 error gyp ERR! command "/data/data/com.termux/files/usr/bin/node" "/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "rebuild"
+36 error gyp ERR! cwd /data/data/com.termux/files/usr/lib/node_modules/node-pty
+36 error gyp ERR! node -v v25.8.2
+36 error gyp ERR! node-gyp -v v12.3.0
+36 error gyp ERR! $npm_package_name node-pty
+36 error gyp ERR! $npm_package_version 1.1.0
+36 error gyp ERR! not ok
+37 silly unfinished npm timer reify 1777762790487
+38 silly unfinished npm timer reify:build 1777762796633
+39 silly unfinished npm timer build 1777762796634
+40 silly unfinished npm timer build:deps 1777762796635
+41 silly unfinished npm timer build:run:install 1777762796639
+42 silly unfinished npm timer build:run:install:node_modules/node-pty 1777762796641
+43 verbose cwd /data/data/com.termux/files/home
+44 verbose os Linux 5.10.236-android13-4-31267806
+45 verbose node v25.8.2
+46 verbose npm  v11.13.0
+47 verbose exit 1
+48 verbose code 1
+49 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2026-05-02T22_59_45_889Z-debug-0.log
